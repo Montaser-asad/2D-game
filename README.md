@@ -34,7 +34,7 @@ Maps are `.ber` files located in `src/maps/`. The game ships with 5 stages of in
 | 4 | `map4.ber` | 3 | 🟠 Tight corridors |
 | 5 | `map5.ber` | 4 | 🔴 Final challenge |
 
-### Want to creat your own map ??
+## Want to creat your own map ??
 ### Map Rules
 
 A valid map must:
